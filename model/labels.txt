@@ -1,0 +1,7 @@
+0 Alluvial
+1 Arid
+2 Black
+3 Laterite
+4 Mountain
+5 Red
+6 Yellow
